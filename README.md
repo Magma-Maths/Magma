@@ -1,6 +1,6 @@
 # Magma Issue Tracker
 
-The official issue tracker for the [Magma Computational Algebra System](https://magma.maths.usyd.edu.au/).
+The official issue tracker for the [Magma Computational Algebra System](https://magma-maths.org/).
 
 **Note: This repository is primarily for issue tracking and feature requests.**
 
@@ -12,13 +12,13 @@ We really appreciate bug reports and feature requests. Bugs exist because we don
 - [**✨ Request a Feature**](https://github.com/Magma-Maths/Magma/issues/new?template=feature_request.yml)
 - [**❓ Other**](https://github.com/Magma-Maths/Magma/issues/new?template=other.yml)
 
-If you prefer not to use GitHub, or have privacy concerns about sharing code publicly, you can report bugs by email at [magma-bugs@maths.usyd.edu.au](mailto:magma-bugs@maths.usyd.edu.au).
+If you prefer not to use GitHub, or have privacy concerns about sharing code publicly, you can report bugs by email at [magma.bugs@sydney.edu.au](mailto:magma.bugs@sydney.edu.au).
 
 ### Before You File an Issue
 
 1. **[Search existing issues](https://github.com/Magma-Maths/Magma/issues?q=is%3Aissue)** to check if your problem has already been reported.
-2. **Verify on the latest version** if possible: confirm the issue still occurs on the most recent version. If the bug is simple enough, you can quickly check using the [online calculator](https://magma.maths.usyd.edu.au/calc/).
-3. **Check the [Magma Handbook](https://magma.maths.usyd.edu.au/magma/handbook/)** to make sure the behaviour isn't documented or expected.
+2. **Verify on the latest version** if possible: confirm the issue still occurs on the most recent version. If the bug is simple enough, you can quickly check using the [online calculator](https://magma-maths.org/calc/).
+3. **Check the [Magma Handbook](https://docs.magma-maths.org/)** to make sure the behavior isn't documented or expected.
 
 ### Providing a Good Bug Report
 
@@ -31,7 +31,7 @@ We welcome suggestions for new functionality or improvements to existing algorit
 
 ## Installation and Licensing
 
-For **installation, registration, or licensing** issues, please email the Magma Group directly at [magma@maths.usyd.edu.au](mailto:magma@maths.usyd.edu.au) instead of opening an issue here.
+For **installation, registration, or licensing** issues, please email the Magma Group directly at [magma.admin@sydney.edu.au](mailto:magma.admin@sydney.edu.au) instead of opening an issue here.
 
 ## Internal Errors
 
@@ -50,9 +50,9 @@ This is a defensive check: Magma regularly asserts that its internal state is co
 
 ## Useful Links
 
-- [Magma Home Page](https://magma.maths.usyd.edu.au/)
-- [Magma Handbook](https://magma.maths.usyd.edu.au/magma/handbook/)
-- [Magma Calculator (Online)](https://magma.maths.usyd.edu.au/calc/)
-- [Downloads & Patch Releases](https://magma.maths.usyd.edu.au/magma/download/)
-- [Release Notes](https://magma.maths.usyd.edu.au/magma/releasenotes/)
-- Email: [magma-bugs@maths.usyd.edu.au](mailto:magma-bugs@maths.usyd.edu.au)
+- [Magma Home Page](https://magma-maths.org/)
+- [Magma Handbook](https://docs.magma-maths.org/)
+- [Magma Calculator (Online)](https://magma-maths.org/calc/)
+- [Downloads & Patch Releases](https://magma-maths.org/download/)
+- [Release Notes](https://docs.magma-maths.org/patchnotes/)
+- Email: [magma.bugs@sydney.edu.au](mailto:magma.bugs@sydney.edu.au)
